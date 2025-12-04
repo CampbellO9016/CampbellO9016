@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+A student interested in Computer Science
 <!--
 **CampbellO9016/CampbellO9016** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
