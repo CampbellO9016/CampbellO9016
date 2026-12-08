@@ -1,5 +1,7 @@
 ## Hi there 👋
-A student interested in Computer Science
+A student interested in Computer Science and Environmental Engineering
+- 🔭 I’m currently working on a lost and found database.
+- 🌱 I’m currently learning more about software engineering and AI.
 <!--
 **CampbellO9016/CampbellO9016** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
